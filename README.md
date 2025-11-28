@@ -1,16 +1,80 @@
-# React + Vite
+# 💰 Budget Tracker App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and practical budgeting application built with React and Vite. Track your daily expenses, set monthly budgets, and see how much you have remaining.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ✅ Set monthly budget
+- ✅ Add expenses with item name and price
+- ✅ View total spent vs budget
+- ✅ See remaining budget
+- ✅ Visual progress bar showing budget usage
+- ✅ Delete expenses
+- ✅ Beautiful, modern UI with gradient design
+- ✅ Responsive design for mobile and desktop
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** - JavaScript library for building user interfaces
+- **Vite** - Fast build tool and development server
+- **CSS3** - Modern styling with gradients and animations
+- **JavaScript (ES6+)** - Modern JavaScript features
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+```bash
+git clone https://github.com/wmrasic01-oss/budgeting-app.git
+cd budgeting-app
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to the URL shown (usually `http://localhost:5173`)
+
+## 🎯 How to Use
+
+1. **Set Your Budget**: Enter your monthly budget and click "Set Budget"
+2. **Add Expenses**: Enter item name (e.g., "Groceries", "Gas", "Coffee") and price
+3. **Track Spending**: See your total spent, remaining budget, and progress bar
+4. **Manage Expenses**: Delete expenses by clicking the × button
+
+## 📸 Features Overview
+
+- **Budget Setting**: Set and change your monthly budget anytime
+- **Expense Tracking**: Add expenses with names and prices
+- **Visual Progress**: Color-coded progress bar (green → yellow → red)
+- **Real-time Calculations**: Automatically calculates totals and remaining budget
+- **Expense List**: View all expenses with dates
+
+## 🔮 Future Improvements
+
+- [ ] Local storage to persist budget and expenses
+- [ ] Categories for expenses (Food, Transportation, Entertainment, etc.)
+- [ ] Receipt scanning with OCR (Optical Character Recognition)
+- [ ] Barcode scanning for automatic price lookup
+- [ ] Monthly reports and charts
+- [ ] Export data to CSV
+- [ ] Dark/light mode toggle
+- [ ] Multiple budget categories
+
+## 📝 License
+
+This project is open source and available for learning purposes.
+
+## 👨‍💻 Author
+
+**Walter Rasic**
+- GitHub: [@wmrasic01-oss](https://github.com/wmrasic01-oss)
+
+---
+
+Built with ❤️ as a practical budgeting tool
