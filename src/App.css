@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin-top: 20px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 2.5em;
+}
+
+h2 {
+  color: #444;
+  margin-bottom: 15px;
+  font-size: 1.5em;
+}
+
+/* Budget Section */
+.budget-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.budget-form {
+  display: flex;
+  gap: 10px;
+}
+
+.budget-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.budget-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.set-budget-btn {
+  padding: 12px 24px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.set-budget-btn:hover {
+  background: #5568d3;
+}
+
+.budget-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget-amount {
+  font-size: 2em;
+  font-weight: bold;
+  color: #667eea;
+}
+
+.change-budget-btn {
+  padding: 8px 16px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.change-budget-btn:hover {
+  background: #5a6268;
+}
+
+/* Summary Section */
+.summary-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.summary-card h3 {
+  color: #666;
+  font-size: 1em;
+  margin-bottom: 8px;
+}
+
+.amount {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.amount.spent {
+  color: #ff6b6b;
+}
+
+.amount.remaining {
+  color: #51cf66;
+}
+
+.amount.over-budget {
+  color: #ff4757;
+}
+
+.progress-bar-container {
+  margin-top: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 25px;
+  background: #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #51cf66 0%, #ffd43b 50%, #ff6b6b 100%);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Expense Section */
+.expense-section {
+  margin-bottom: 25px;
+}
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-input {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.expense-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.add-expense-btn {
+  padding: 12px;
+  background: #51cf66;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.add-expense-btn:hover {
+  background: #40c057;
+}
+
+/* Expenses List */
+.expenses-section {
+  margin-top: 25px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+  font-style: italic;
+}
+
+.expenses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  transition: transform 0.2s;
+}
+
+.expense-item:hover {
+  transform: translateX(5px);
+}
+
+.expense-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.expense-name {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.expense-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.expense-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.expense-price {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #ff6b6b;
+  min-width: 80px;
+  text-align: right;
+}
+
+.delete-btn {
+  width: 30px;
+  height: 30px;
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.delete-btn:hover {
+  background: #ff3838;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  .budget-form {
+    flex-direction: column;
+  }
+
+  .expense-form {
+    flex-direction: column;
+  }
+}
